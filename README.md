@@ -1,6 +1,7 @@
 # Clasificación de spam con NLP y Transformers
 
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+[![Kaggle](https://img.shields.io/badge/Kaggle-notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/chiissuu/nlp-jesus-leon-romero-atienza)
 
 Clasificación de mensajes en spam y legítimos mediante procesamiento del lenguaje natural (NLP). Es la segunda práctica de la asignatura de Inteligencia Artificial (curso 2026-2027), presentada a la competición de Kaggle [`u-tad-26-ai-spam-not-spam`](https://www.kaggle.com/competitions/u-tad-26-ai-spam-not-spam).
 
@@ -45,6 +46,8 @@ Las conclusiones principales son cuatro:
 - Más complejidad no garantiza mejores resultados en todos los conjuntos: RoBERTa supera a DistilBERT en el público, pero no en el privado.
 
 ## Ejecutar
+
+Puedes ver el notebook ejecutado o copiarlo y ejecutarlo directamente en [Kaggle](https://www.kaggle.com/code/chiissuu/nlp-jesus-leon-romero-atienza), con **Copy & Edit**.
 
 El notebook está pensado para Kaggle: lee los datos de `/kaggle/input/competitions/...`. Para ejecutarlo hace falta unirse a la competición, añadir sus datos al notebook y activar **GPU e Internet**, que se utiliza para instalar Transformers y descargar los modelos preentrenados. Los datos **no se incluyen** en el repositorio.
 
